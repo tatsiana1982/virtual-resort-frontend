@@ -1,0 +1,181 @@
+{
+  "nav": {
+    "home": "Azure Pearl",
+    "language": "Language"
+  },
+  "progress": {
+    "book": "Book",
+    "fly": "Fly",
+    "arrive": "Arrive",
+    "explore": "Explore",
+    "depart": "Depart"
+  },
+  "butler": {
+    "chooseTitle": "Choose Your Personal Butler",
+    "chooseSubtitle": "Your dedicated AI-powered butler will accompany you throughout your entire stay",
+    "experienceIntro": "Experience our virtual Azure Resort & Spa in a relaxing, imaginative mode — and share your experience with friends.",
+    "journeyTitle": "Plan Your Virtual Journey",
+    "journeySubtitle": "Five effortless chapters from arrival to farewell",
+    "step1Title": "Book & Butler",
+    "step1Desc": "Choose your butler and reserve your dream suite",
+    "step2Title": "Fly In",
+    "step2Desc": "Soar to paradise on your private flight",
+    "step3Title": "Arrive",
+    "step3Desc": "Upload your photo and step into the resort",
+    "step4Title": "Explore",
+    "step4Desc": "Spa, pool, dining, AI photos & VIP surprises",
+    "step5Title": "Share",
+    "step5Desc": "Checkout, farewell letter & memories to share",
+    "selectButlerHint": "Tap a butler to continue",
+    "beginJourney": "BEGIN YOUR JOURNEY",
+    "welcomeTagline": "WELCOME TO YOUR VIRTUAL PARADISE",
+    "askPlaceholder": "Ask {name}...",
+    "yourButler": "Your personal butler",
+    "male": "Sebastian",
+    "female": "Amélie",
+    "maleTitle": "Head Butler",
+    "femaleTitle": "Senior Concierge",
+    "chatError": "Your butler is temporarily unavailable. Please try again.",
+    "maleBio": "Refined, attentive, and impeccably trained in the art of bespoke hospitality.",
+    "femaleBio": "Warm, intuitive, and dedicated to curating every moment of your perfect escape."
+  },
+  "welcome": {
+    "tagline": "MALDIVES · BALI · SEYCHELLES",
+    "title": "Start Your Virtual Stay",
+    "subtitle": "An immersive 5-star resort experience crafted exclusively for you.",
+    "reserve": "Reserve Your Paradise",
+    "guestName": "GUEST NAME",
+    "guestPlaceholder": "Your full name",
+    "selectSuite": "SELECT YOUR SUITE",
+    "checkIn": "CHECK-IN DATE",
+    "duration": "STAY DURATION",
+    "night": "night",
+    "nights": "nights",
+    "included": "Included in your virtual stay",
+    "bookNow": "BOOK NOW"
+  },
+  "flight": {
+    "title": "Your Flight to Paradise",
+    "destination": "Destination",
+    "continue": "Continue to Arrival"
+  },
+  "arrival": {
+    "title": "Welcome to Paradise",
+    "uploadPhoto": "Upload Your Photo",
+    "uploadHint": "We'll place you in resort scenes while keeping your identity",
+    "transfer": "Choose Transfer",
+    "welcome": "Welcome Package",
+    "continue": "Enter the Resort",
+    "free": "Complimentary",
+    "vipHint": "Upload a photo and select a transfer to unlock",
+    "vipNeedPhoto": "Please upload your photo first",
+    "vipNeedTransfer": "Please select a transfer option",
+    "generateError": "Could not generate your VIP photo. Please try again."
+  },
+  "hub": {
+    "greetingMorning": "Good Morning",
+    "greetingAfternoon": "Good Afternoon",
+    "greetingEvening": "Good Evening",
+    "valuedGuest": "Valued Guest",
+    "atYourService": "is at your service"
+  },
+  "room": {
+    "title": "Your Suite",
+    "explore": "Explore Views",
+    "extras": "Room Extras",
+    "back": "Back to Resort"
+  },
+  "restaurant": {
+    "title": "Azure Pearl Restaurant",
+    "order": "Order",
+    "ordered": "Ordered",
+    "orderPlaced": "Order sent to the kitchen",
+    "orderMessage": "Your butler will confirm shortly. Feel free to explore more of the resort.",
+    "back": "Back to Resort"
+  },
+  "fitness": {
+    "title": "Fitness & Wellness",
+    "book": "Book Session",
+    "booked": "Booked",
+    "bookedTitle": "Session reserved",
+    "bookedMessage": "Your trainer will meet you at the fitness deck. Explore more of the resort anytime.",
+    "back": "Back to Resort"
+  },
+  "spa": {
+    "title": "Spa & Wellness",
+    "book": "Book Treatment",
+    "booked": "Booked",
+    "bookedTitle": "Treatment booked",
+    "bookedMessage": "Your spa therapist is preparing your sanctuary. Explore more of the resort anytime.",
+    "back": "Back to Resort"
+  },
+  "pool": {
+    "title": "Infinity Pool",
+    "generatePhoto": "Generate Resort Photo",
+    "back": "Back to Resort"
+  },
+  "roomService": {
+    "title": "Room Service",
+    "add": "Add to Order",
+    "added": "Added",
+    "order": "Place Order",
+    "orderPlaced": "Order Received!",
+    "orderMessage": "Your order is being prepared. Estimated delivery: 25 minutes.",
+    "back": "Back to Resort"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "Summary of your Azure Pearl experience",
+    "vipItems": "VIP Surprises",
+    "freeStay": "Your virtual stay is complimentary",
+    "total": "VIP Total",
+    "paid": "Paid",
+    "alreadyPaid": "All VIP services were paid during your stay",
+    "payWithPaypal": "Pay with PayPal",
+    "continue": "Complete Journey",
+    "continuing": "Continuing...",
+    "noVip": "No VIP surprises selected — your stay is entirely free"
+  },
+  "goodbye": {
+    "title": "Until We Meet Again",
+    "dear": "Dear",
+    "guest": "Distinguished Guest",
+    "downloadLetter": "Download Letter",
+    "downloadingLetter": "Generating PDF...",
+    "shareMemory": "Share Your Memory",
+    "restart": "Start New Journey",
+    "tshirtOffer": "How about the photo with our Brand Resort T-shirt?",
+    "tshirtNeedPhoto": "Please upload your photo first",
+    "tshirtGenerateError": "Could not generate your t-shirt photo. Please try again.",
+    "letterBody1": "It has been our greatest honour to welcome you to Azure Pearl Resort & Spa. In your {days} days with us, we hope you discovered not just a destination, but a sanctuary — a place where time slows and every moment is crafted for your soul.",
+    "letterBody2": "Your {room} was yours alone — a private universe above the waters. The ocean whispers your name, and the palms bend in farewell. Until we see you again, carry the peace of Azure Pearl in your heart.",
+    "letterClosing": "With warmth and gratitude,",
+    "letterSignature": "The Azure Pearl Family"
+  },
+  "vip": {
+    "arrival": "VIP ELITE PHOTO WITH SELECTED TRANSFER",
+    "mocktail": "Exclusive Welcome Mocktail",
+    "roomGift": "Curated Room Gift Surprise",
+    "spaPremium": "Spa Premium Upgrade",
+    "premiumDinner": "VIP Starlight Premium Dinner",
+    "photoAlbum": "Final Digital Photo Album",
+    "tshirt": "Brand Resort T-Shirt Photo",
+    "unlock": "Unlock VIP Surprise",
+    "price": "$1.00",
+    "add": "Add VIP Surprise"
+  },
+  "common": {
+    "free": "Free",
+    "included": "Included",
+    "back": "Back",
+    "continue": "Continue",
+    "download": "Download",
+    "generating": "Generating your image...",
+    "uploadPhoto": "Upload Photo",
+    "backToResort": "Back to Resort",
+    "exploreMore": "Explore more of the resort"
+  },
+  "footer": {
+    "tagline": "Azure Pearl Resort & Spa — Virtual Paradise"
+  }
+}

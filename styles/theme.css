@@ -1,0 +1,36 @@
+:root {
+  --font-size: 16px;
+  --background: #060f1e;
+  --foreground: #f5f0e8;
+  --primary: #c9a84c;
+  --primary-foreground: #060f1e;
+  --accent: #0e8a94;
+  --gold: #c9a84c;
+  --gold-light: #e8c878;
+  --ocean: #0e8a94;
+  --cream: #f5f0e8;
+  --navy: #060f1e;
+  --border: rgba(201, 168, 76, 0.2);
+  --radius: 1rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-gold: var(--gold);
+  --color-cream: var(--cream);
+  --color-navy: var(--navy);
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'DM Sans', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'DM Sans', sans-serif;
+  }
+  h1, h2, h3 { font-family: 'Playfair Display', serif; }
+}
